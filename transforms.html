@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transforms & GradientsS</title>
+    <style>
+        *{
+            background-color:dimgray;
+            
+
+        }
+        .h{
+            background-color: white;
+            font-size:xx-large;
+            margin-top: 0px;
+        }
+        
+        .parent{
+            height: 300px;
+            width: 300px;
+            margin: 50px;
+            background-image: repeating-linear-gradient(aqua 20%,yellow 30%,pink 10%);
+            animation-name: trans;
+            animation-duration: 52s;
+            animation-delay: 2s;
+            border-radius: 200px;
+            animation-iteration-count: infinite;
+            display: inline-block;
+           text-align: center;
+        }
+        .child{
+             height: 300px;
+            width: 300px;
+            margin: 50px;
+           background-image: repeating-conic-gradient(orange 10%,white 15%,green 20%);
+            animation-name: trans;
+            animation-duration: 2s;
+            animation-delay: 3s;
+            border-radius: 200px;
+            animation-iteration-count: infinite;
+            display: inline-block;
+            text-align: center;
+           
+
+        }
+        .mee{
+            height: 100px;
+            width: 300px;
+            margin: 100px;
+            background-image: linear-gradient(lightblue ,lightyellow ,aqua);
+            animation-name: trans;
+            animation-duration: 1s;
+            animation-delay: 1s;
+            transform: translatex(00px);
+            animation-iteration-count: infinite;
+            animation-direction:reverse;
+            transform: rotate(-350deg);
+            transform: skew(55deg);
+            text-align: center;
+            display: inline-block;
+            position: absolute;
+            
+           
+           
+            
+        }
+        @keyframes trans{
+            from {
+                top: 0;
+                left: p;
+                transform:rotate(350deg)
+            }
+            to{
+                top:700px;
+                left: 300px;
+
+            }
+
+        }
+
+
+    </style>
+</head>
+<body>
+<h1><mark><marquee>Transforms & Gradients</marquee></mark></h1>
+<div class="parent">Transforms</div>
+<div class="child">Animations</div>
+<div class="mee">Malleswari</div>
+
+
+</body>
+</html> 
